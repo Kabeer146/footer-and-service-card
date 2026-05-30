@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /* background */
+    body{
+      background-image: url(ima.jpg);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: auto;
+    }
+
+    /* Navbar */
+    .navbar{
+    background: #111827;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 100px;
+    }
+
+    .logo{
+      color: #00bcd4;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .nav-links{
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links li a{
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover{
+      color: #00bcd4;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px){
+      .navbar{
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .nav-links{
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    /* Content of service card */
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    body .service-card{
+    background-color: #0f172a; /* Dark Blue-Gray Background */
+    color: #ffffff;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header Styling */
+.header-section {
+    max-width: 800%;
+    padding: 60px 20px;
+    text-align: center;
+    margin: auto;
+}
+
+.header-section h1 {
+  color: #00bcd4;
+  justify-content: center;
+  font-size: 40px;
+}
+
+.header-section p {
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Grid Layout for 10 Cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Individual Card Design */
+.service-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 30px;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Numbering on top-right */
+.card-no {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #334155;
+    transition: color 0.3s ease;
+}
+
+/* Headings & Paragraphs */
+.service-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #f8fafc;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Badge/Tag */
+.tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    background: #293548;
+    color: #38bdf8;
+    border-radius: 20px;
+}
+
+/* --- Hover State Animations --- */
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 15px 30px rgba(56, 189, 248, 0.1);
+}
+
+.service-card:hover .card-no {
+    color: rgba(56, 189, 248, 0.2); /* Number dynamic ho jayega */
+}
+
+.service-card:hover h3 {
+    color: #38bdf8; /* Text color change */
+}
+
+/*footer*/
+    .content{
+      flex: 1;
+      padding: 40px;
+    }
+
+    footer{
+      background: #111827;
+      padding: 40px 20px 20px;
+    }
+
+    .footer-container{
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .footer-box h2{
+      margin-bottom: 15px;
+      color: #38bdf8;
+    }
+
+    .footer-box p,
+    .footer-box a{
+      color: #d6dbe4;
+      text-decoration: none;
+      line-height: 1.8;
+      font-size: 15px;
+    }
+
+    .footer-box a:hover{
+      color: #38bdf8;
+    }
+
+    .social-links a{
+      display: inline-block;
+      margin-right: 10px;
+      background: #1f2937;
+      padding: 10px 14px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover{
+      background: #38bdf8;
+      color: #000;
+    }
+
+    .footer-bottom{
+      text-align: center;
+      margin-top: 30px;
+      border-top: 1px solid #374151;
+      padding-top: 15px;
+      font-size: 14px;
+      color: #749adb;
+    }
+
+  </style>
+
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="logo">Web Developer & Design</div>
+
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="header-section">
+        <h1>Web Development Me Kya Sikhein?</h1>
+        <p>Hum aapko basic se lekar advanced level tak ye 10 ahem skills sikhate hain.</p>
+    </div>
+
+    <div class="cards-grid">
+        
+        <div class="service-card">
+            <div class="card-no">01</div>
+            <h3>HTML5 Essentials</h3>
+            <p>Webpage ka skeleton banana sikhein. Links, tables, forms, aur semantic tags ka sahi istemal.</p>
+            <span class="tag">Basic</span>
+        </div>
+
+        <div class="service-card">
+            <div class="card-no">02</div>
+            <h3>CSS3 Styling</h3>
+            <p>Webpage ko khoobsurat banana. Colors, fonts, backgrounds, aur layouts ko design karna.</p>
+            <span class="tag">Basic</span>
+        </div>
+
+        <div class="service-card">
+            <div class="card-no">03</div>
+            <h3>Responsive Design</h3>
+            <p>Media Queries aur Flexbox/Grid ka use kar k websites ko Mobile aur Tablet ke liye perfect banana.</p>
+            <span class="tag">Design</span>
+        </div>
+
+        <div class="service-card">
+            <div class="card-no">04</div>
+            <h3>JavaScript (JS)</h3>
+            <p>Websites me jaan dalna. Pop-ups, sliders, validation, aur dynamic functionality add karna.</p>
+            <span class="tag">Logic</span>
+        </div>
+
+        <div class="service-card">
+            <div class="card-no">05</div>
+            <h3>Tailwind CSS</h3>
+            <p>Modern aur fast styling framework. Kam time me utility classes ke sath professional UI design karna.</p>
+            <span class="tag">Framework</span>
+        </div>
+
+        <div class="service-card">
+            <div class="card-no">06</div>
+            <h3>Git & GitHub</h3>
+            <p>Code ko manage karna, versions track karna, aur doosre developers ke sath mil kar kaam karna.</p>
+            <span class="tag">Tools</span>
+        </div>
+
+        <div class="service-card">
+            <div class="card-no">07</div>
+            <h3>React.js</h3>
+            <p>Single Page Applications (SPA) banana seekhein jo Facebook aur Instagram ki tarah super fast chalti hain.</p>
+            <span class="tag">Frontend</span>
+        </div>
+
+        <div class="service-card">
+            <div class="card-no">08</div>
+            <h3>Node.js & Express</h3>
+            <p>Backend development seekhein. Server banana, APIs create karna, aur database ko control karna.</p>
+            <span class="tag">Backend</span>
+        </div>
+
+        <div class="service-card">
+            <div class="card-no">09</div>
+            <h3>Database (MongoDB)</h3>
+            <p>User ka data safe rakhna. Signup, Login, aur posts ke data ko database me store karna.</p>
+            <span class="tag">Database</span>
+        </div>
+
+        <div class="service-card">
+            <div class="card-no">10</div>
+            <h3>Deployment (Hosting)</h3>
+            <p>Apni bnai hui website ko internet par live karna taake puri duniya aapka kaam dekh sake.</p>
+            <span class="tag">Live</span>
+        </div>
+
+    </div>
+
+
+   <div class="content">
+    <h1>Web Developer & Design</h1>
+    <p>Coding with Kabeer </p>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+
+     <div class="footer-box">
+        <h2>Quick Links</h2>
+        <p><a href="home.html">Home</a></p>
+        <p><a href="services.html">Services</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+
+      <div class="footer-box">
+       <h2>Contact</h2>
+        <p>Email: info@example.com</p>
+        <p>Phone: +92 300 1234567</p>
+        <p>Karachi, Pakistan</p>
+      </div>
+
+      <div class="footer-box">
+        <h2>Follow Us</h2>
+        <div class="social-links">
+          <a href="#">Facebook</a><br> <br>
+          <a href="#">Instagram</a><br> <br>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 All Rights Reserved | Designed By Kabeer 
+    </div>
+  </footer>
+
+</body>
+</html
